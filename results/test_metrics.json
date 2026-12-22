@@ -1,0 +1,206 @@
+{
+  "cnn": {
+    "model": "cnn",
+    "test_accuracy": 0.8747,
+    "test_accuracy_percent": 87.47,
+    "test_samples": 3000,
+    "classes": [
+      "buildings",
+      "forest",
+      "glacier",
+      "mountain",
+      "sea",
+      "street"
+    ],
+    "class_metrics": {
+      "buildings": {
+        "precision": 0.8845,
+        "recall": 0.8764,
+        "f1_score": 0.8805,
+        "support": 437
+      },
+      "forest": {
+        "precision": 0.9661,
+        "recall": 0.962,
+        "f1_score": 0.9641,
+        "support": 474
+      },
+      "glacier": {
+        "precision": 0.8867,
+        "recall": 0.736,
+        "f1_score": 0.8043,
+        "support": 553
+      },
+      "mountain": {
+        "precision": 0.7659,
+        "recall": 0.8724,
+        "f1_score": 0.8157,
+        "support": 525
+      },
+      "sea": {
+        "precision": 0.8893,
+        "recall": 0.9137,
+        "f1_score": 0.9014,
+        "support": 510
+      },
+      "street": {
+        "precision": 0.8833,
+        "recall": 0.9062,
+        "f1_score": 0.8946,
+        "support": 501
+      }
+    },
+    "confusion_matrix": [
+      [
+        383,
+        1,
+        1,
+        4,
+        5,
+        43
+      ],
+      [
+        1,
+        456,
+        0,
+        4,
+        0,
+        13
+      ],
+      [
+        5,
+        3,
+        407,
+        107,
+        29,
+        2
+      ],
+      [
+        1,
+        7,
+        39,
+        458,
+        19,
+        1
+      ],
+      [
+        6,
+        4,
+        12,
+        21,
+        466,
+        1
+      ],
+      [
+        37,
+        1,
+        0,
+        4,
+        5,
+        454
+      ]
+    ]
+  },
+  "vgg16": {
+    "model": "vgg16",
+    "test_accuracy": 0.9163,
+    "test_accuracy_percent": 91.63,
+    "test_samples": 3000,
+    "classes": [
+      "buildings",
+      "forest",
+      "glacier",
+      "mountain",
+      "sea",
+      "street"
+    ],
+    "class_metrics": {
+      "buildings": {
+        "precision": 0.9338,
+        "recall": 0.9039,
+        "f1_score": 0.9186,
+        "support": 437
+      },
+      "forest": {
+        "precision": 0.9874,
+        "recall": 0.9937,
+        "f1_score": 0.9905,
+        "support": 474
+      },
+      "glacier": {
+        "precision": 0.8972,
+        "recall": 0.8047,
+        "f1_score": 0.8484,
+        "support": 553
+      },
+      "mountain": {
+        "precision": 0.8439,
+        "recall": 0.8857,
+        "f1_score": 0.8643,
+        "support": 525
+      },
+      "sea": {
+        "precision": 0.9314,
+        "recall": 0.9843,
+        "f1_score": 0.9571,
+        "support": 510
+      },
+      "street": {
+        "precision": 0.9163,
+        "recall": 0.9401,
+        "f1_score": 0.9281,
+        "support": 501
+      }
+    },
+    "confusion_matrix": [
+      [
+        395,
+        0,
+        0,
+        1,
+        1,
+        40
+      ],
+      [
+        0,
+        471,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        445,
+        82,
+        21,
+        1
+      ],
+      [
+        0,
+        2,
+        45,
+        465,
+        12,
+        1
+      ],
+      [
+        2,
+        0,
+        5,
+        1,
+        502,
+        0
+      ],
+      [
+        25,
+        1,
+        0,
+        1,
+        3,
+        471
+      ]
+    ]
+  }
+}
