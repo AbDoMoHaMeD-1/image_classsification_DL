@@ -1,5 +1,5 @@
 """Train CNN and VGG16 on the prepared scene images."""
-
+#sssssssssssss
 import json
 
 import matplotlib.pyplot as plt
